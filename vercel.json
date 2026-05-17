@@ -1,5 +1,0 @@
-{
-  "buildCommand": "pnpm --filter ./artifacts/luxe-electronics build",
-  "outputDirectory": "artifacts/luxe-electronics/dist",
-  "framework": "vite"
-}
