@@ -1,7 +1,7 @@
 {
   "framework": "vite",
   "buildCommand": "pnpm run build",
-  "outputDirectory": "artifacts/luxe-electronics/dist/public",
+  "outputDirectory": "dist/public",
   "rewrites": [
     {
       "source": "/(.*)",
