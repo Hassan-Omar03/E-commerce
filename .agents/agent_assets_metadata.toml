@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "XxBYn09L0yfPadpy0uLaf"
+uri = "file://artifacts/luxe-electronics/public/images/iphone.png"
+type = "image"
+title = "iPhone 17 Pro"
+
+[[generated]]
+id = "qV78HiqSlK2HPKb9yJYdD"
+uri = "file://artifacts/luxe-electronics/public/images/macbook.png"
+type = "image"
+title = "MacBook Pro M4"
+
+[[generated]]
+id = "mQRR1IcCJ14dQ9cGLcRg2"
+uri = "file://artifacts/luxe-electronics/public/images/airpods.png"
+type = "image"
+title = "AirPods Pro 3rd gen"
+
+[[generated]]
+id = "A-zAYpIE3-vFVTXK2bnwC"
+uri = "file://artifacts/luxe-electronics/public/images/sony-headphones.png"
+type = "image"
+title = "Sony WH-1000XM5"
+
+[[generated]]
+id = "XnKSG7cBe6M1b6uiJLzXt"
+uri = "file://artifacts/luxe-electronics/public/images/ps5.png"
+type = "image"
+title = "PS5 Pro"
+
+[[generated]]
+id = "N3-Cvl23ux0NkoBFRRlnw"
+uri = "file://artifacts/luxe-electronics/public/images/apple-watch.png"
+type = "image"
+title = "Apple Watch Ultra 2"
+
+[[generated]]
+id = "oNyPqj7HW-uPe3GxVgsbC"
+uri = "file://artifacts/luxe-electronics/public/images/quest3.png"
+type = "image"
+title = "Meta Quest 3"
+
+[[generated]]
+id = "4DAfCvVeap-f8DI1_1LrY"
+uri = "file://artifacts/luxe-electronics/public/images/bo-speaker.png"
+type = "image"
+title = "Bang & Olufsen Speaker"
+
+[[generated]]
+id = "weHoujX5vQetOLHFEHkuF"
+uri = "file://artifacts/luxe-electronics/public/images/smart-ring.png"
+type = "image"
+title = "Luxury Smart Ring"
+
+[[generated]]
+id = "ARkYjlcWkn04wFSEqd23y"
+uri = "file://artifacts/luxe-electronics/public/images/camera.png"
+type = "image"
+title = "Premium Camera"

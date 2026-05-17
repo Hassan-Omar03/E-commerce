@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Luxe Electronics"
+version = "1.0.0"
+id = "artifacts/luxe-electronics"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24503
+
+[services.development]
+run = "pnpm --filter @workspace/luxe-electronics run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/luxe-electronics", "run", "build" ]
+publicDir = "artifacts/luxe-electronics/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24503"
+BASE_PATH = "/"

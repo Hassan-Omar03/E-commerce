@@ -1,0 +1,179 @@
+Create an insanely premium luxury Electronics E-commerce website with cinematic animations and ultra-smooth modern interactions that instantly impress high-paying clients.
+
+The website should NOT feel like a normal ecommerce store.
+
+It should feel like:
+- A luxury tech commercial
+- A futuristic Apple launch event
+- A cinematic product experience
+- A billion-dollar electronics brand
+
+━━━━━━━━━━━━━━━━━━━━━━━
+MAIN EXPERIENCE
+━━━━━━━━━━━━━━━━━━━━━━━
+
+As soon as the website opens:
+
+- Start with a black luxury loading screen
+- Show smooth cinematic logo animation
+- Add ambient moving light effects
+- Slowly reveal premium electronics products one by one
+- Products should slide smoothly into the screen
+- One product stays visible for a few seconds
+- Then the next premium product smoothly replaces it
+- Create cinematic transition between every product
+- Add motion blur while changing products
+- Add elegant zoom and camera movement effects
+- Background should subtly animate while products change
+- Products should feel alive and floating
+
+The opening animation should feel like:
+“A premium movie trailer for luxury electronics.”
+
+━━━━━━━━━━━━━━━━━━━━━━━
+HERO SECTION
+━━━━━━━━━━━━━━━━━━━━━━━
+
+Create a fullscreen cinematic hero section with:
+- Giant premium product visuals
+- Floating electronics devices
+- Smooth automatic product carousel
+- Dynamic product switching
+- Cinematic motion transitions
+- Smooth fade + slide animations
+- Elegant typography reveal effects
+- Interactive CTA buttons
+- Mouse reactive movement
+- Soft premium lighting effects
+
+Featured products:
+- iPhone 17 Pro
+- MacBook Pro
+- AirPods Pro
+- Sony Headphones
+- Gaming Consoles
+- Smart Watches
+- VR Headsets
+- Premium Speakers
+
+━━━━━━━━━━━━━━━━━━━━━━━
+ANIMATION STYLE
+━━━━━━━━━━━━━━━━━━━━━━━
+
+Use extremely smooth animations everywhere:
+- Floating product animations
+- Scroll reveal transitions
+- Motion blur effects
+- Smooth cinematic easing
+- Premium hover effects
+- Dynamic page transitions
+- Glass reflection movement
+- Smooth fade sequences
+- Product zoom effects
+- Interactive cursor animations
+- Layered scrolling motion
+- Floating UI elements
+- Background movement effects
+
+The website should constantly feel smooth, alive, and cinematic.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+SPECIAL PRODUCT SHOWCASE
+━━━━━━━━━━━━━━━━━━━━━━━
+
+Create a premium product showcase where:
+- Products automatically transition one after another
+- Each product enters dramatically
+- Text content animates separately
+- Buttons animate elegantly
+- Background changes smoothly with products
+- Camera-style movement is added
+- Products rotate slightly while floating
+- Smooth reflections move across products
+
+Make it feel like:
+“A futuristic luxury electronics advertisement.”
+
+━━━━━━━━━━━━━━━━━━━━━━━
+DESIGN STYLE
+━━━━━━━━━━━━━━━━━━━━━━━
+
+Use:
+- Matte black backgrounds
+- Deep charcoal tones
+- Titanium gray surfaces
+- Clean white typography
+- Minimal blue highlights
+- Premium glassmorphism
+- Elegant spacing
+- Luxury UI design
+- Soft shadows
+- Metallic reflections
+
+Avoid:
+- Cheap ecommerce designs
+- Over-glowing cyberpunk effects
+- Purple neon overload
+- Basic layouts
+
+━━━━━━━━━━━━━━━━━━━━━━━
+HEADER / NAVBAR
+━━━━━━━━━━━━━━━━━━━━━━━
+
+- Floating transparent navbar
+- Frosted glass blur
+- Smooth hover animations
+- Elegant mobile menu
+- Sticky scroll behavior
+- Animated search interaction
+- Premium cart animation
+
+━━━━━━━━━━━━━━━━━━━━━━━
+SECTIONS
+━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Cinematic Intro Animation
+2. Luxury Hero Slider
+3. Premium Featured Products
+4. Trending Electronics
+5. Interactive Categories
+6. Product Showcase Experience
+7. New Arrivals
+8. Customer Reviews
+9. Brand Logos
+10. Newsletter Section
+11. Luxury Footer
+
+━━━━━━━━━━━━━━━━━━━━━━━
+PRODUCT CARD DESIGN
+━━━━━━━━━━━━━━━━━━━━━━━
+
+Each card should include:
+- Glassmorphism effect
+- Product image zoom on hover
+- Smooth hover lift
+- Floating animation
+- Elegant shadows
+- Animated buttons
+- Premium transitions
+- Cinematic interactions
+
+━━━━━━━━━━━━━━━━━━━━━━━
+TECH STACK
+━━━━━━━━━━━━━━━━━━━━━━━
+
+Use:
+- Next.js 15
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- ShadCN UI
+
+━━━━━━━━━━━━━━━━━━━━━━━
+FINAL GOAL
+━━━━━━━━━━━━━━━━━━━━━━━
+
+The final website should feel like:
+“A luxury futuristic electronics company presentation made for elite modern customers.”
+
+Every animation, transition, product movement, and interaction should feel cinematic, smooth, expensive, modern, and visually unforgettable.
